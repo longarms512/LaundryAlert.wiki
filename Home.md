@@ -1,1 +1,1 @@
-Welcome to the LaundryMachineSensor wiki!
+# Laundry Machine Notification Decive
