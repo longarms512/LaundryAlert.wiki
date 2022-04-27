@@ -28,5 +28,6 @@ Electronics:
 * [RGB LED](https://www.sparkfun.com/products/105)
 * [Pushbuttons (2)](https://www.sparkfun.com/products/9190)
 * [Resistors 330ohm (3)](https://www.sparkfun.com/products/14490)
+
 Non-Electronics:
 * Washing Machine
