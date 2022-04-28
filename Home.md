@@ -41,6 +41,26 @@ Photo of our device wired together
 
 The MBed LPC1768 is used to control all the components on the device. Two pushbuttons are used to arm and reset the device when it is ready to use and done respectively. The MBed processes the data from the IMU and outputs the current run time on the LCD and state information to the LCD and LED. Once the MBed has sensed a stop in motion from the IMU, it will send a signal to the Pi Zero signifying it to send a notification to the user via Node-Red. 
 
+| Mbed | Pi Zero | LSM9DS1 | LCD Display | RGB LED | PushButtons |
+| :---:         |     :---:      |    :---: | :---:   |     :---:   |    :---: | 
+| 5V   | git status     | git status    | git status   | git status     | git status    |
+| 3.3v  | git diff       | git diff      | git status   | git status     | git status    |
+| GND  | git diff       | git diff      | git status   | git status     | git status    |
+| P7  | git diff       | git diff      | git status   | git status     | git status    |
+| P8  | git diff       | git diff      | git status   | git status     | git status    |
+| p9  | git diff       | git diff      | git status   | git status     | git status    |
+| p10  | git diff       | git diff      | git status   | git status     | git status    |
+| p13  | git diff       | git diff      | git status   | git status     | git status    |
+| p14  | git diff       | git diff      | git status   | git status     | git status    |
+| p15  | git diff       | git diff      | git status   | git status     | git status    |
+| p20  | git diff       | git diff      | git status   | git status     | git status    |
+| p21  | git diff       | git diff      | git status   | git status     | git status    |
+| p22  | git diff       | git diff      | git status   | git status     | git status    |
+| p23  | git diff       | git diff      | git status   | git status     | git status    |
+
+
+
+
 ## Source Code
 
 All source code is included in this repository. Run it by importing the repository into the MBed Cloud Compiler. Make sure to include all the libraries.
