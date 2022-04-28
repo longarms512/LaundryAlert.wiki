@@ -39,7 +39,7 @@ Non-Electronics:
 Photo of our device wired together
 ![IMG_4615](https://user-images.githubusercontent.com/64879103/165650223-caf4adab-e898-465c-8bbe-3a66cc6f1e17.jpg)
 
-
+The MBed LPC1768 is used to control all the components on the device. Two pushbuttons are used to arm and reset the device when it is ready to use and done respectively. The MBed processes the data from the IMU and outputs the current run time on the LCD and state information to the LCD and LED. Once the MBed has sensed a stop in motion from the IMU, it will send a signal to the Pi Zero signifying it to send a notification to the user via Node-Red. 
 
 ## Source Code
 
