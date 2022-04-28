@@ -40,7 +40,9 @@ All source code is included in this repository. Run it by importing the reposito
 
 main.cpp for MBed
 
-`	#include "LSM9DS1.h"
+`	
+
+    #include "LSM9DS1.h"
 	#include "PinDetect.h"
 	#include "mbed.h"
 	#include "rtos.h"
