@@ -34,6 +34,13 @@ Electronics:
 Non-Electronics:
 * Washing Machine
 
+## Schematic and Connection Guide
+
+Photo of our device wired together
+![IMG_4615](https://user-images.githubusercontent.com/64879103/165650223-caf4adab-e898-465c-8bbe-3a66cc6f1e17.jpg)
+
+
+
 ## Source Code
 
 All source code is included in this repository. Run it by importing the repository into the MBed Cloud Compiler. Make sure to include all the libraries.
