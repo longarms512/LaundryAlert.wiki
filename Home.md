@@ -41,22 +41,22 @@ Photo of our device wired together
 
 The MBed LPC1768 is used to control all the components on the device. Two pushbuttons are used to arm and reset the device when it is ready to use and done respectively. The MBed processes the data from the IMU and outputs the current run time on the LCD and state information to the LCD and LED. Once the MBed has sensed a stop in motion from the IMU, it will send a signal to the Pi Zero signifying it to send a notification to the user via Node-Red. 
 
-| Mbed | Pi Zero | LSM9DS1 | LCD Display | RGB LED | PushButtons | 9V Battery Pack |
-| :---:          |  :---:  |    :---: | :---:   |     :---:   |    :---: | :---: | 
-| 5V   |         |         | git status   | git status     | git status    |
-| 3.3v  |        | VDD     | git status   | git status     | git status    |
-| GND  |         |  GND    | git status   | git status     | git status    |
-| P7  |          |         | git status   | git status     | git status    |
-| P8  |          |         | git status   | git status     | git status    |
-| p9  |          | SDA     | git status   | git status     | git status    |
-| p10  |         | SCL     | git status   | git status     | git status    |
-| p13  |         |         | git status   | git status     | git status    |
-| p14  |         |         | git status   | git status     | git status    |
-| p15  |         |         | git status   | git status     | git status    |
-| p20  |  P17    |         | git status   | git status     | git status    |
-| p21  |         |         | git status   | git status     | git status    |
-| p22  |         |         | git status   | git status     | git status    |
-| p23  |         |         | git status   | git status     | git status    |
+| Mbed | Pi Zero | LSM9DS1 | LCD Display | RGB LED | PushButtons |
+| :---:| :---:   |  :---:  |    :---:    | :---:   |     :---:   | 
+| 5V   |         |         |     VDD     |         |             |
+| 3.3v  |        | VDD     |             |         |             |
+| GND  |         |  GND    |     GND     |         |             |
+| P7  |          |         |             |         |     pb1     |
+| P8  |          |         |             |         |      pb2    |
+| p9  |          | SDA     |             |         |             |
+| p10  |         | SCL     |             |         |             |
+| p13  |         |         |       RX    |         |             |
+| p14  |         |         |        TX   |         |             |
+| p15  |         |         |       Reset |         |             |
+| p20  |  P17    |         |             |         |             |
+| p21  |         |         |             |   red   |             |
+| p22  |         |         |             |   green |             |
+| p23  |         |         |             |  blue   |             |
 
 
 
