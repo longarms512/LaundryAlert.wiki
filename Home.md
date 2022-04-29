@@ -45,7 +45,7 @@ The MBed LPC1768 is used to control all the components on the device. Two pushbu
 | :---:| :---:   |  :---:  |    :---:    | :---:   |     :---:   | 
 | 5V   |         |         |     VDD     |         |             |
 | 3.3v  |        | VDD     |             |         |             |
-| GND  |         |  GND    |     GND     |         |             |
+| GND  |         |  GND    |     GND     |   GND   |             |
 | P7  |          |         |             |         |     pb1     |
 | P8  |          |         |             |         |      pb2    |
 | p9  |          | SDA     |             |         |             |
