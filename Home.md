@@ -21,6 +21,7 @@ Washing clothes is a mundane but necessary part of practicing good hygiene. It i
 Our idea aims to solve this problem by making a smart sensor that can be attached to any existing washing machine or dryer and notify the user of the machine when the washer or dryer is complete. The device is primarily controlled by an MBED taking in vibration and motion measurements using an IMU. The device begins on standby mode, waiting to be used. Once the device is "armed" it is constantly checking for motion and if no motion is detected for a certain period of time, it determined that the laundry is done. The MBED then sends a "done" signal to the Raspberry Pi 0 which sends the user an email notifying them their laundry is done. The status of the machine can be seen on the LCD display which shows the current run time, as well as an LED indicator that changes colors based on its current state. 
 
 ![FlowDiagram](https://user-images.githubusercontent.com/64879103/166083244-a21d401e-4df5-4ff1-a811-70563065e367.jpg)
+
 Block Diagram
 
 ## Parts List
