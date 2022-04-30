@@ -1,4 +1,4 @@
-# Laundry Machine Notification Device
+# Laundry Alert Device
 
 **Team Members: Vikram Lokasundaram, Rahul Mone, Connor Latimer, Joshua Lisk**
 
