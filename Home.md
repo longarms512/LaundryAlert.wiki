@@ -11,11 +11,11 @@ Demonstration: [Demo Link](https://youtube.com/shorts/2j2RQrYYSiw?feature=share)
 
 ## Table of Contents
 
-* Project Idea
-* Parts List
-* Schematic and Connection Guide
-* Source Code
-* Future Direction
+* [Project Idea](https://github.com/longarms512/LaundryMachineSensor/wiki/Home/_edit#project-idea)
+* [Parts List](https://github.com/longarms512/LaundryMachineSensor/wiki/Home/_edit#parts-list)
+* [Schematic and Connection Guide](https://github.com/longarms512/LaundryMachineSensor/wiki/Home/_edit#schematic-and-connection-guide)
+* [Source Code](https://github.com/longarms512/LaundryMachineSensor/wiki/Home/_edit#source-code)
+* [Future Direction](https://github.com/longarms512/LaundryMachineSensor/wiki/Home/_edit#future-direction)
 
 ## Project Idea
 
@@ -302,3 +302,5 @@ main.cpp for MBed
 
 	}
 `
+
+# Future Direction
