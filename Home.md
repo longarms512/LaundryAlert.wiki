@@ -69,7 +69,7 @@ The MBed LPC1768 is used to control all the components on the device. Two pushbu
 | p22  |         |         |             |   green |             |
 | p23  |         |         |             |  blue   |             |
 
-
+Note: Two exterior 9V power sources were used to power the Mbed and the Rasperry Pi Zero. 
 
 
 ## Source Code
