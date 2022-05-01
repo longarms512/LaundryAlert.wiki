@@ -308,5 +308,5 @@ main.cpp for MBed
 `
 
 # Future Direction
-
+The next steps we would take on this project would be to make it more compact and aesthetically pleasing. We would look to put all the components on a single PCB and make an enclosure for the device making it smaller and easier to attach to any machine. We would also look to make one power source for the device rather than the current setup which requires two separate 9V power sources. The final addition we would make to the device would be to make a companion app where you would be able to enter your email for NodeRed, add and manage multiple LaundryAlert devices, and snooze notifications similar to an alarm clock. This would add a mobile user interface, thus simplifying and enhancing the user experience. 
 
